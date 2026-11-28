@@ -14,7 +14,7 @@ format:
 
 * [2026]{style="background-color: lightgray; color: black; font-size: 1em; padding: 4px 8px; border-radius: 5px; font-weight: bold;"} **A Novel ESG Indicator from Textual Data: Construction, Evaluation, and Risk Management Applications.** <br> Dehghan Jabarabadi, Sh.; Amendola, A.; Candila, V.; Winker, P. <br> *Journal of Socio-Economic Planning Sciences*. <br> [DOI: https://doi.org/10.1016/j.seps.2026.102647](https://doi.org/10.1016/j.seps.2026.102647)
 
-  <a href="data/ESG-2026-Paper.pdf" target="_blank">
+  <a href="../data/ESG-2026-Paper.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Access-Open%20Access-green.svg" alt="Open Access">
   </a>
  
@@ -44,7 +44,7 @@ format:
 
 * [2018]{style="background-color: lightgray; color: black; font-size: 1em; padding: 4px 8px; border-radius: 5px; font-weight: bold;"} **Oil Price, Financial Markets Index and Inflation in Iran’s Economy.** <br> Fattahi, S.; Soheili, K.; Dehghan Jabarabadi, Sh. <br> *International Journal of Management and Applied Science (IJMAS)*. <br> [DOI: https://iraj.doionline.org/dx/IJMAS-IRAJ-DOIONLINE-14574](https://iraj.doionline.org/dx/IJMAS-IRAJ-DOIONLINE-14574)  
   
-  <a href="data/IJMAS-2018-Paper.pdf" target="_blank">
+  <a href="../data/IJMAS-2018-Paper.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Access-Open%20Access-green.svg" alt="Access: Open Access">
   </a>
 
@@ -52,7 +52,7 @@ format:
 
 * [2018]{style="background-color: lightgray; color: black; font-size: 1em; padding: 4px 8px; border-radius: 5px; font-weight: bold;"} **Analysis of Spillover Effects between Oil and Stock Market during Multi-Scales, Using GARCH-BEKK model.** <br> Karimi, MS.; Hadarian, M.; Dehghan Jabarabadi, Sh. <br> *Financial Economics (IAUCTB)*. <br> [DOI: https://journals.iau.ir/article_543455.html?lang=en](https://journals.iau.ir/article_543455.html?lang=en) 
 
-  <a href="data/IAUCTB-2018-Paper.pdf" target="_blank">
+  <a href="../data/IAUCTB-2018-Paper.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Access-Open%20Access-green.svg" alt="Access: Open Access">
   </a>
 
